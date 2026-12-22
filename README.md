@@ -1,10 +1,10 @@
 # hiiiii I'm Lucia 🤸🏻‍♀️
 
-I'm a Computer Engineering & Computer Science student at **USC** (B.S. expected May 2028, minor in Applied Analytics). I like backend systems and algorithms, and I like building them for real people with real constraints.
+I'm a Computer Engineering & Computer Science student at **USC** (B.S. expected May 2028, minor in Applied Analytics). I like exploring my interests outside of engineering within my projects. Specifically, I enjoy backend, algorithms, and networking and how they can apply to health, human performance, and improve our day to day lives.
 
-I grew up in Panama and competed five times for Panama's national gymnastics team, which shaped me into who I am today. I take risks and am not afraid to try new, uncomfortable things.
+I grew up in Panama and competed five times for Panama's national gymnastics team, which shaped me into who I am today. Gymnastics taught me to take risks, and seek that uncomfortable feeling where I can push myself to be better every single day. 
 
-I love a good challenge, and enjoy surfing, snowboarding, running (even though I'm not very good at it), and gymnastics.
+I do not like being bored and love a good challenge. I love surfing, snowboarding, running (even though I'm not very good at it), and gymnastics.
 
 **I'm interested in:** software engineering, backend, algorithms, forward-deployed engineering, and hardware. I'm always open to new opportunities and the chance to keep growing!
 
