@@ -1,6 +1,6 @@
 # Hi, I'm Lucía Paulino! 🤸‍♀️
 
-<img src="https://luciapau-30.github.io/personal-portfolio/about-pics/lucia-headshot.webp" alt="Lucía Paulino's professional headshot" align="right" width="165" />
+<img src="./assets/lucia-headshot.webp" alt="Lucía Paulino's professional headshot" align="right" width="165" />
 
 **Computer Engineering & Computer Science @ USC Viterbi**  
 Software engineering · Systems · Applied AI · Sports technology
@@ -15,53 +15,52 @@ I'm a Panamanian engineering student who enjoys building software and hardware t
 
 [**Portfolio**](https://luciapau-30.github.io/personal-portfolio/) · [**LinkedIn**](https://www.linkedin.com/in/luc%C3%ADa-paulino-43571a304) · [**Email**](mailto:luciapaulino2024@gmail.com)
 
-## Selected projects
+## 🚀 Selected projects
 
-### 🤸 [NCAA Gymnastics Recruit Database](https://github.com/luciapau-30/gymnastics-recruits)
-
-I built the gymnastics recruiting analytics tool I wished existed: a searchable dashboard of **3,536 athlete records** with event-based ratings, school and regional analyses, and CSV export. It includes a reproducible cleaning pipeline, tests for data and rating rules, and GitHub Actions.
-
-**Python · pandas · Streamlit · Plotly · pytest · GitHub Actions**
-
-[Open app](https://gymnastics-recruits-ohrtqszxjbcf5voognscce.streamlit.app/) · [Repository](https://github.com/luciapau-30/gymnastics-recruits)
-
-### 🧠 [Piece of Mind](https://github.com/luciapau-30/menu-assistant)
-
-A dietary-screening prototype inspired by my own experience with celiac disease. A vision model extracts ingredients from menu photos; user review and deterministic rules flag restriction conflicts and incomplete information. The backend uses authentication, database migrations, mock-based tests and a prompt evaluation harness that measures ingredient precision and recall.
-
-**Python · FastAPI · PostgreSQL · SQLAlchemy · Groq · LLM evaluation**
-
-[Repository](https://github.com/luciapau-30/menu-assistant)
-
-### 🚙 [Carpoolz](https://github.com/luciapau-30/carpoolz)
-
-Built a ride coordination application for USC Ski & Snowboard. The matching algorithm handles about **50 riders**, using availability, seat capacity, trip dates and preferences to assign outbound and return rides, alongside real-time changes.
-
-**React · JavaScript · Supabase · PostgreSQL**
-
-[Repository](https://github.com/luciapau-30/carpoolz) · [Demo](https://github.com/user-attachments/assets/cfbc94d3-6895-4e65-a14b-c2ab3857b5e3)
-
-### 🥫 [SmartPantry](https://github.com/luciapau-30/smartpantry_)
-
-Team-built pantry tracker and recipe recommendation application. I implemented the weighted recommendation engine, an **11-table MySQL schema**, backend endpoints, and background grocery-expiry alerts over WebSockets.
-
-**Java · MySQL · JDBC · REST APIs · WebSockets**
-
-[Repository](https://github.com/luciapau-30/smartpantry_) · [Demo](https://youtu.be/vEIm5NRgVd0)
-
-### 🏔️ [Go Mammoth](https://github.com/luciapau-30/new-mammoth-app)
-
-A ski and snowboard mobile application exploring live lift status, GPS ride recording, route maps and locally stored ride history.
-
-**React Native · Expo · GPS · REST APIs**
-
-[Repository](https://github.com/luciapau-30/new-mammoth-app)
-
-### ⚙️ Systems & embedded engineering
-
-At USC, I built a C++ adaptive video proxy and DNS load balancer, a reliable transport implementation with sliding windows and selective retransmission, and a Verilog side-scrolling game running on a Nexys A7 FPGA. Read about these projects in my [portfolio](https://luciapau-30.github.io/personal-portfolio/#work).
-
-**C++ · Linux · Sockets · Verilog · FPGA · Vivado**
+<table width="100%">
+  <tr>
+    <td width="50%" valign="top" align="left">
+      <h3><a href="https://github.com/luciapau-30/gymnastics-recruits">🤸 NCAA Gymnastics Recruit Database</a></h3>
+      <p>Sports analytics dashboard with <strong>3,536 athlete records</strong>, event-based ratings, school and regional analyses, and CSV export. Includes reproducible data cleaning, validation tests and CI.</p>
+      <p><code>Python</code> <code>pandas</code> <code>Streamlit</code> <code>Plotly</code> <code>pytest</code></p>
+      <p><a href="https://gymnastics-recruits-ohrtqszxjbcf5voognscce.streamlit.app/">Live app ↗</a> · <a href="https://github.com/luciapau-30/gymnastics-recruits">Repository ↗</a></p>
+    </td>
+    <td width="50%" valign="top" align="left">
+      <h3><a href="https://github.com/luciapau-30/menu-assistant">🧠 Piece of Mind</a></h3>
+      <p>AI-assisted dietary-screening prototype inspired by my experience with celiac disease. Combines vision-model ingredient extraction with deterministic checks, structured validation and an evaluation harness.</p>
+      <p><code>Python</code> <code>FastAPI</code> <code>PostgreSQL</code> <code>Groq</code> <code>pytest</code></p>
+      <p><a href="https://github.com/luciapau-30/menu-assistant">Repository ↗</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top" align="left">
+      <h3><a href="https://github.com/luciapau-30/carpoolz">🚙 Carpoolz</a></h3>
+      <p>Ride coordination app for USC Ski &amp; Snowboard. Handles about <strong>50 riders</strong> with rule-based matching for capacity, time overlap, trip preferences and live changes.</p>
+      <p><code>React</code> <code>JavaScript</code> <code>Supabase</code> <code>PostgreSQL</code></p>
+      <p><a href="https://github.com/luciapau-30/carpoolz">Repository ↗</a> · <a href="https://github.com/user-attachments/assets/cfbc94d3-6895-4e65-a14b-c2ab3857b5e3">Demo ↗</a></p>
+    </td>
+    <td width="50%" valign="top" align="left">
+      <h3><a href="https://github.com/luciapau-30/smartpantry_">🥫 SmartPantry</a></h3>
+      <p>Team-built pantry tracker and recipe recommender. I implemented recipe ranking, an <strong>11-table MySQL schema</strong>, backend endpoints, and WebSocket alerts from background expiry checks.</p>
+      <p><code>Java</code> <code>MySQL</code> <code>JDBC</code> <code>REST APIs</code> <code>WebSockets</code></p>
+      <p><a href="https://github.com/luciapau-30/smartpantry_">Repository ↗</a> · <a href="https://youtu.be/vEIm5NRgVd0">Demo ↗</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top" align="left">
+      <h3><a href="https://github.com/luciapau-30/new-mammoth-app">🏔️ Go Mammoth</a></h3>
+      <p>A ski and snowboard mobile app exploring GPS ride recording, live lift conditions, route mapping, and locally stored ride history.</p>
+      <p><code>React Native</code> <code>Expo</code> <code>GPS</code> <code>REST APIs</code></p>
+      <p><a href="https://github.com/luciapau-30/new-mammoth-app">Repository ↗</a></p>
+    </td>
+    <td width="50%" valign="top" align="left">
+      <h3><a href="https://luciapau-30.github.io/personal-portfolio/#work">⚙️ Systems &amp; Embedded Engineering</a></h3>
+      <p>USC engineering projects spanning a C++ adaptive video proxy and DNS load balancer, reliable transport with selective retransmission, and a Verilog game running on a Nexys A7 FPGA.</p>
+      <p><code>C++</code> <code>Linux</code> <code>Sockets</code> <code>Verilog</code> <code>FPGA</code> <code>Vivado</code></p>
+      <p><a href="https://luciapau-30.github.io/personal-portfolio/#work">Project case studies ↗</a></p>
+    </td>
+  </tr>
+</table>
 
 ## Experience
 
@@ -70,16 +69,42 @@ At USC, I built a C++ adaptive video proxy and DNS load balancer, a reliable tra
 - **USC Student-Athlete Academic Services — CS & Math Tutor:** tutor 12 Division I athletes in algorithms and calculus.
 - **SCOPE USC:** co-built a React Native app during a six-week development sprint and demoed it to 20+ users.
 
-## Technical toolkit
+## 🛠️ Technical toolkit
 
-| Area | Tools |
+### Languages
+
+<img src="https://skillicons.dev/icons?i=py,cpp,c,java,go,js&amp;theme=dark" alt="Python, C++, C, Java, Go, JavaScript" width="310" />
+
+`SQL` · `Verilog` · `PicoBlaze assembly`
+
+### Software, data &amp; AI
+
+<img src="https://skillicons.dev/icons?i=fastapi,react,postgres,mysql,supabase,pytorch,sklearn&amp;theme=dark" alt="FastAPI, React, PostgreSQL, MySQL, Supabase, PyTorch, scikit-learn" width="365" />
+
+`React Native` · `SQLAlchemy` · `REST APIs` · `WebSockets` · `pandas` · `LLM APIs` · `pytest`
+
+### Systems, digital design &amp; developer tools
+
+<img src="https://skillicons.dev/icons?i=linux,docker,git,githubactions&amp;theme=dark" alt="Linux, Docker, Git, GitHub Actions" width="205" />
+
+<img src="https://img.shields.io/badge/FPGA-194E59?style=for-the-badge" alt="FPGA" /> <img src="https://img.shields.io/badge/Verilog-194E59?style=for-the-badge" alt="Verilog" /> <img src="https://img.shields.io/badge/Vivado-194E59?style=for-the-badge&amp;logo=amd&amp;logoColor=white" alt="Vivado" /> <img src="https://img.shields.io/badge/QuestaSim-194E59?style=for-the-badge" alt="QuestaSim" />
+
+`TCP/IP` · `DNS` · `Sockets` · `Wireshark` · `RTL Design` · `VGA`
+
+<details>
+<summary><strong>Full technical breakdown</strong></summary>
+
+| Area | Skills |
 | --- | --- |
-| Programming | Python, C++, C, Java, Go, JavaScript, SQL, Verilog |
-| Backend & data | FastAPI, REST APIs, PostgreSQL, MySQL, SQLAlchemy, Supabase, WebSockets |
-| AI & evaluation | LLM APIs, pandas, PyTorch, scikit-learn, pytest |
-| Systems & hardware | Linux, Docker, TCP/IP, DNS, sockets, Wireshark, Vivado, FPGA |
-| Frontend & mobile | React, React Native, Expo |
-| Developer workflow | Git, GitHub Actions, integration tests, mocking |
+| Programming | Python · C++ · C · Java · Go · JavaScript · SQL · Verilog · PicoBlaze assembly |
+| Backend & data | FastAPI · Spring Boot · Java Servlets · PostgreSQL · MySQL · SQLAlchemy · Supabase · REST APIs · WebSockets |
+| AI & evaluation | LLM APIs · pandas · PyTorch · scikit-learn · prompt evaluation · JSON validation |
+| Systems & networking | Linux · Docker · TCP/IP · UDP · DNS · HTTP · socket programming · Wireshark |
+| Digital design | RTL · finite state machines · FPGA prototyping · Vivado · QuestaSim · Verilog testbenches · VGA |
+| Frontend & mobile | React · React Native · Expo |
+| Developer workflow | Git · GitHub Actions · pytest · integration tests · mocking |
+
+</details>
 
 ## Outside engineering
 
