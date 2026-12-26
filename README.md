@@ -3,9 +3,9 @@
 <img src="./assets/lucia-headshot.webp" alt="Lucía Paulino's professional headshot" align="right" width="165" />
 
 **Computer Engineering & Computer Science @ USC Viterbi**  
-Software engineering · Systems · Applied AI · Sports technology
+Software engineering · Networking · FPGA & digital design · Applied AI
 
-I'm a USC engineering student who enjoys building software and hardware that solve real problems. I especially enjoy backend engineering, algorithms, networking, and bringing technology to sports and everyday life.
+I'm a USC engineering student who enjoys building software and hardware that solve real problems. I especially enjoy backend engineering, algorithms, computer networks, and digital design, and applying technology to real-world problems.
 
 - 🎓 USC Viterbi Presidential Scholar · B.S. expected May 2028
 - 💻 Former Technology Consulting Intern @ KPMG
@@ -20,10 +20,24 @@ I'm a USC engineering student who enjoys building software and hardware that sol
 <table width="100%">
   <tr>
     <td width="50%" valign="top" align="left">
-      <h3><a href="https://github.com/luciapau-30/gymnastics-recruits">🤸 NCAA Gymnastics Recruit Database</a></h3>
-      <p>Sports analytics dashboard with <strong>3,536 athlete records</strong>, event-based ratings, school and regional analyses, and CSV export. Includes reproducible data cleaning, validation tests and CI.</p>
-      <p><code>Python</code> <code>pandas</code> <code>Streamlit</code> <code>Plotly</code> <code>pytest</code></p>
-      <p><a href="https://gymnastics-recruits-ohrtqszxjbcf5voognscce.streamlit.app/">Live app ↗</a> · <a href="https://github.com/luciapau-30/gymnastics-recruits">Repository ↗</a></p>
+      <h3><a href="https://luciapau-30.github.io/personal-portfolio/#networks">🌐 Adaptive Video Proxy &amp; DNS Load Balancer</a></h3>
+      <p>C++ HTTP proxy for adaptive video delivery, throughput-based bitrate selection, and DNS load balancing across content servers.</p>
+      <p><code>C++</code> <code>Linux</code> <code>Sockets</code> <code>HTTP</code> <code>DNS</code></p>
+      <p><a href="https://luciapau-30.github.io/personal-portfolio/#networks">Coursework case study ↗</a></p>
+    </td>
+    <td width="50%" valign="top" align="left">
+      <h3><a href="https://luciapau-30.github.io/personal-portfolio/#fpga">⚙️ FPGA Side-Scrolling Game</a></h3>
+      <p>Hardware game on a Nexys A7 FPGA with Verilog state machines, physical button controls, VGA graphics, collision logic, and seven-segment debugging.</p>
+      <p><code>Verilog</code> <code>RTL</code> <code>FPGA</code> <code>Vivado</code> <code>VGA</code></p>
+      <p><a href="https://luciapau-30.github.io/personal-portfolio/#fpga">Coursework case study ↗</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top" align="left">
+      <h3><a href="https://luciapau-30.github.io/personal-portfolio/#transport">📡 Reliable Transport Protocol</a></h3>
+      <p>C++ sender and receiver logic with sliding windows, checksum validation, out-of-order buffering, selective acknowledgments, and timer-based retransmission.</p>
+      <p><code>C++</code> <code>Linux</code> <code>Sockets</code> <code>Transport protocols</code></p>
+      <p><a href="https://luciapau-30.github.io/personal-portfolio/#transport">Coursework case study ↗</a></p>
     </td>
     <td width="50%" valign="top" align="left">
       <h3><a href="https://github.com/luciapau-30/menu-assistant">🧠 Piece of Mind</a></h3>
@@ -34,30 +48,30 @@ I'm a USC engineering student who enjoys building software and hardware that sol
   </tr>
   <tr>
     <td width="50%" valign="top" align="left">
-      <h3><a href="https://github.com/luciapau-30/carpoolz">🚙 Carpoolz</a></h3>
-      <p>Ride coordination app for USC Ski &amp; Snowboard. Handles about <strong>50 riders</strong> with rule-based matching for capacity, time overlap, trip preferences and live changes.</p>
-      <p><code>React</code> <code>JavaScript</code> <code>Supabase</code> <code>PostgreSQL</code></p>
-      <p><a href="https://github.com/luciapau-30/carpoolz">Repository ↗</a> · <a href="https://github.com/user-attachments/assets/cfbc94d3-6895-4e65-a14b-c2ab3857b5e3">Demo ↗</a></p>
-    </td>
-    <td width="50%" valign="top" align="left">
       <h3><a href="https://github.com/luciapau-30/smartpantry_">🥫 SmartPantry</a></h3>
       <p>Team-built pantry tracker and recipe recommender. I implemented recipe ranking, an <strong>11-table MySQL schema</strong>, backend endpoints, and WebSocket alerts from background expiry checks.</p>
       <p><code>Java</code> <code>MySQL</code> <code>JDBC</code> <code>REST APIs</code> <code>WebSockets</code></p>
       <p><a href="https://github.com/luciapau-30/smartpantry_">Repository ↗</a> · <a href="https://youtu.be/vEIm5NRgVd0">Demo ↗</a></p>
     </td>
+    <td width="50%" valign="top" align="left">
+      <h3><a href="https://github.com/luciapau-30/carpoolz">🚙 Carpoolz</a></h3>
+      <p>Ride coordination app for USC Ski &amp; Snowboard. Handles about <strong>50 riders</strong> with rule-based matching for capacity, time overlap, trip preferences and live changes.</p>
+      <p><code>React</code> <code>JavaScript</code> <code>Supabase</code> <code>PostgreSQL</code></p>
+      <p><a href="https://github.com/luciapau-30/carpoolz">Repository ↗</a> · <a href="https://github.com/user-attachments/assets/cfbc94d3-6895-4e65-a14b-c2ab3857b5e3">Demo ↗</a></p>
+    </td>
   </tr>
   <tr>
+    <td width="50%" valign="top" align="left">
+      <h3><a href="https://github.com/luciapau-30/gymnastics-recruits">🤸 NCAA Gymnastics Recruit Database</a></h3>
+      <p>Sports analytics dashboard with <strong>3,536 recruit records</strong>, event-based ratings, school and regional analyses, and CSV export. Includes reproducible data cleaning, validation tests and CI.</p>
+      <p><code>Python</code> <code>pandas</code> <code>Streamlit</code> <code>Plotly</code> <code>pytest</code></p>
+      <p><a href="https://gymnastics-recruits-ohrtqszxjbcf5voognscce.streamlit.app/">Live app ↗</a> · <a href="https://github.com/luciapau-30/gymnastics-recruits">Repository ↗</a></p>
+    </td>
     <td width="50%" valign="top" align="left">
       <h3><a href="https://github.com/luciapau-30/new-mammoth-app">🏔️ Go Mammoth</a></h3>
       <p>A ski and snowboard mobile app exploring GPS ride recording, live lift conditions, route mapping, and locally stored ride history.</p>
       <p><code>React Native</code> <code>Expo</code> <code>GPS</code> <code>REST APIs</code></p>
       <p><a href="https://github.com/luciapau-30/new-mammoth-app">Repository ↗</a></p>
-    </td>
-    <td width="50%" valign="top" align="left">
-      <h3><a href="https://luciapau-30.github.io/personal-portfolio/#work">⚙️ Systems &amp; Embedded Engineering</a></h3>
-      <p>USC engineering projects spanning a C++ adaptive video proxy and DNS load balancer, reliable transport with selective retransmission, and a Verilog game running on a Nexys A7 FPGA.</p>
-      <p><code>C++</code> <code>Linux</code> <code>Sockets</code> <code>Verilog</code> <code>FPGA</code> <code>Vivado</code></p>
-      <p><a href="https://luciapau-30.github.io/personal-portfolio/#work">Project case studies ↗</a></p>
     </td>
   </tr>
 </table>
