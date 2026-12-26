@@ -5,7 +5,7 @@
 **Computer Engineering & Computer Science @ USC Viterbi**  
 Software engineering · Systems · Applied AI · Sports technology
 
-I'm a Panamanian engineering student who enjoys building software and hardware that solve real problems. I especially enjoy backend engineering, algorithms, networking, and bringing technology to sports and everyday life.
+I'm a USC engineering student who enjoys building software and hardware that solve real problems. I especially enjoy backend engineering, algorithms, networking, and bringing technology to sports and everyday life.
 
 - 🎓 USC Viterbi Presidential Scholar · B.S. expected May 2028
 - 💻 Former Technology Consulting Intern @ KPMG
