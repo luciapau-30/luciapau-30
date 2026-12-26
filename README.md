@@ -1,6 +1,6 @@
 # Hi, I'm Lucía Paulino! 🤸‍♀️
 
-<img src="https://luciapau-30.github.io/personal-portfolio/about-pics/lucia-profile-headshot.webp" alt="Lucía Paulino's professional headshot" align="right" width="165" />
+<img src="https://luciapau-30.github.io/personal-portfolio/about-pics/lucia-profile-headshot.webp?v=2" alt="Lucía Paulino's professional headshot" align="right" width="165" />
 
 **Computer Engineering & Computer Science @ USC Viterbi**  
 Software engineering · Networking · FPGA & digital design · Applied AI
